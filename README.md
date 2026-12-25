@@ -1,50 +1,75 @@
-# 💫 About Me:
-🔭 I'm currently building — **OrganLink Aid**, a React/TypeScript organ donation coordination platform (Vite, Tailwind, shadcn/ui, Supabase) with a live matching engine<br>
-✅ Just shipped — **FlipInsight**, an end-to-end data analytics platform on the Flipkart dataset: ETL + SQLAlchemy ORM, 3 ML models (price regressor, category classifier, recommender), an 11-endpoint FastAPI backend, a Chart.js dashboard, Docker + GitHub Actions CI/CD, and 19 passing pytest tests<br>
-👯 I'm looking to collaborate on — AI/ML and data engineering side-projects, especially FastAPI backends, multi-agent LLM systems, or applied ML pipelines<br>
-🤝 I'm looking for help with — Breaking into AI/data engineering internships in the Indian tech ecosystem (open to Bengaluru & remote roles)<br>
-🌱 I'm currently learning — LangGraph-based multi-agent orchestration and production-grade LLMOps (Redis/ChromaDB memory, Celery async dispatch, Postgres-backed HITL approval flows)<br>
-💬 Ask me about — FastAPI system design, ML pipelines end-to-end (ETL → model → API → dashboard), computer vision (YOLOv8 + tracking), or competitive programming (200+ LeetCode solved, Top 15 of 900+ teams at Graph-E-thon 3.0)<br>
-📜 Certifications — AWS Certified Cloud Practitioner · Oracle OCI AI Foundations<br>
-⚡ Fun fact — I built a full YOLOv8n + ByteTrack store intelligence system (FastAPI + SQLite backend, live SSE dashboard, deployed to Render, 40 tests @ 84% coverage) solo in 48 hours for the Purplle Tech Challenge 2026
+<img src="assets/header.svg" alt="Paarth Agarwal — Software Engineer focused on backend systems, developer tools and applied ML. B.Tech CSE '27, Graphic Era University, Dehradun, India." width="100%">
 
+<p>
+  <a href="https://paarth01.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-paarth01.github.io-0ea5e9?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/paarth-agl"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-paarth--agl-0ea5e9?style=flat-square"></a></p>
 
-## 🚀 Featured Projects
+I'm a final-year B.Tech Computer Science student who builds **backend services and developer tools**: APIs, data pipelines and static-analysis tools, with the tests, CI and failure handling around them. Most of my work is in Python and TypeScript, and I use machine learning where it fits the problem.
 
-| Project | Description | Stack |
-|---|---|---|
-| **FlipInsight** | End-to-end retail analytics platform — ETL, 3 ML models, 11-endpoint API, dashboard, CI/CD, 19 tests | FastAPI · SQLAlchemy · scikit-learn · Chart.js · Docker · GitHub Actions |
-| **OrganLink Aid** | Organ donation coordination platform with a live matching engine | React · TypeScript · Vite · Tailwind · shadcn/ui · Supabase |
-| **Multi-Agent Orchestration System** | LangGraph Supervisor agent with Redis/ChromaDB memory, Postgres HITL approval queue, Celery async dispatch, 83 tests | LangGraph · FastAPI · Redis · ChromaDB · Celery · Postgres |
-| **Purplle Tech Challenge 2026 — Store Intelligence** | Solo 48-hour build: real-time detection & tracking pipeline with live dashboard, deployed | YOLOv8n · ByteTrack · FastAPI · SQLite · SSE |
-| **Alzheimer's FDG-PET Classification** | CBAM-ResNet50 classifier on the ADNI dataset with Grad-CAM explainability; write-up as an IEEE conference paper | PyTorch · CBAM-ResNet50 · Grad-CAM · LaTeX |
-| **Real-Time Sales Analytics Pipeline** | Streaming pipeline with anomaly detection and BI dashboarding, 24 unit tests | Kafka · Avro · Power BI |
-| **AeroGraphFed** | Geospatial analytics platform processing 5GB+ satellite data with sub-200ms inference API | XGBoost · FastAPI · AWS |
-| **DocChat** | Local retrieval-augmented generation pipeline for document Q&A | FastAPI · Ollama/LLM · AWS |
-| **CRYPTXFER** | Encrypted async file transfer service | AES-GCM 256-bit · FastAPI |
-| **Smart Delivery Route Optimizer** | TSP solver via bitmask DP handling 163,800+ state transitions in under 2 seconds | C++ · FastAPI · PostgreSQL |
+**Looking for:** Software Engineering internships and Graduate Engineer Trainee / new-grad SDE roles (2027 graduate).
 
+**Currently building:** [codebase-handover-assistant](https://github.com/Paarth01/codebase-handover-assistant), a VS Code extension that answers questions about an unfamiliar codebase and drops any claim whose `file:line` citation can't be verified at the indexed git commit.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_paarth_ag) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/paarth-agl)
+## Featured projects
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Paarth01&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Paarth01&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Paarth01&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### [SlopGuard](https://github.com/Paarth01/slopguard)
+**A security scanner for AI-generated code.** Checks every import against the live PyPI/npm registries to catch hallucinated packages, and runs 10 AST-based vulnerability rules. It ships as a CLI, a REST API with zip-bomb and SSRF protections, and a GitHub Action that comments on PRs.\
+<sub>`Python` `FastAPI` `AST` `Docker` `GitHub Actions` · 112 tests · [live demo](https://slopguard-nhri.onrender.com/docs)</sub>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Paarth01&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+### [ShipIntel AI](https://github.com/Paarth01/shipintel-ai)
+**Evidence-backed field extraction from shipping documents.** A rule-based pipeline (regex, gazetteer, optional OCR) extracts 10 fields from PDFs. Every value links to its page and offset, and the pipeline returns `null` instead of guessing. It runs as a FastAPI service with process-isolated workers and is evaluated on a held-out split.\
+<sub>`Python` `FastAPI` `PyMuPDF` `Streamlit` `Docker` · 294 tests, 92% coverage in CI</sub>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### [Distributed Rate Limiter](https://github.com/Paarth01/rate-limiter)
+**One shared quota across stateless gateway replicas.** A token bucket implemented as an atomic Redis Lua script, behind three FastAPI gateways and Nginx. A circuit breaker plus an explicit fail-open/fail-closed policy handle Redis outages.\
+<sub>`Python` `Redis` `Lua` `Nginx` `Docker` · load-tested with Locust</sub>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Paarth01&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### [Mini C Compiler & Debugger](https://github.com/Paarth01/C-Code-Compiler-and-Debugger)
+**A C-subset compiler and stack VM built from scratch.** A hand-written lexer and recursive-descent parser feed semantic analysis, bytecode generation and a stack VM with call frames and a heap. You can step through programs from a CLI debugger or a WebSocket-driven web IDE.\
+<sub>`Python` `Compilers` `FastAPI` `WebSockets` `React`</sub>
 
----
-[![](https://komarev.com/ghpvc/?username=Paarth01&icon=0&color=1)](https://visitcount.itsvg.in)
+### [Real-Time Sales Analytics](https://github.com/Paarth01/real-time-sales-analytics)
+**A streaming pipeline with anomaly alerts.** Avro events flow through Kafka with Schema Registry into PostgreSQL via idempotent inserts. The consumer computes tumbling-window aggregates with rolling z-score anomaly detection and sends throttled Slack/email alerts.\
+<sub>`Python` `Kafka` `Avro` `PostgreSQL` `Docker` · 37 tests</sub>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [Store Intelligence](https://github.com/Paarth01/Store-Intelligence-Real-time-Retail-Analytics-Pipeline)
+**Retail analytics from CCTV footage.** YOLOv8 with ByteTrack turns video into visitor events (entry, zone dwell, re-entry). A FastAPI service then serves funnels, heatmaps, anomaly checks and a live Server-Sent Events dashboard. Built for the Purplle Tech Challenge 2026.\
+<sub>`Python` `YOLOv8` `OpenCV` `FastAPI` `SQLite` `SSE` · 40 tests</sub>
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Project | What it is |
+|---|---|
+| [Code Plagiarism Detector](https://github.com/Paarth01/plagiarism-detector) | Winnowing, Greedy String Tiling, AST normalisation and program-dependence-graph comparison, implemented from the papers |
+| [LL(1) Grammar Debugger](https://github.com/Paarth01/LL-1-Grammar-Debugger-Visual-Parser) | Left-recursion removal, left factoring, FIRST/FOLLOW and LL(1) table construction with conflict detection, plus parse-tree visualisation |
+| [Explainable Multimodal Skin Diagnosis](https://github.com/Paarth01/explainable-multimodal-skin-diagnosis) | B.Tech major project: a controlled study of fusing clinical metadata with frozen DINOv2 features on HAM10000, using lesion-grouped cross-validation |
+| [codebase-handover-assistant](https://github.com/Paarth01/codebase-handover-assistant) | A TypeScript VS Code extension with hybrid BM25 + vector retrieval and a deterministic citation validator (in progress) |
+
+</details>
+
+## Tech stack
+
+| Area | Tools I've used in the projects above |
+|---|---|
+| Languages | Python, TypeScript, C, C++, SQL, JavaScript |
+| Backend | FastAPI, REST, WebSockets, Server-Sent Events, Node.js |
+| Data & infrastructure | PostgreSQL, Redis, SQLite, Kafka, Docker, Nginx, Linux |
+| Testing & CI | pytest, Vitest, ruff, mypy, GitHub Actions |
+| ML | PyTorch, scikit-learn, YOLOv8, OpenCV, Hugging Face Transformers |
+
+## Experience & collaboration
+
+- **Technical Programs Lead**, The Designovation Hub (student organisation): I coordinate technical workshops and manage the team that delivers them.
+- **Team projects:** I contributed a notifications API module with tests and the Docker setup to [AssetFlow](https://github.com/Akhil-P7/AssetFlow/pulls?q=is%3Apr+author%3APaarth01) (2 merged PRs), and frontend–backend integration to [VidyutDhara](https://github.com/Akhil-P7/VidyutDhara/pull/1).
+
+## Certifications & achievements
+
+- Oracle Cloud Infrastructure 2025 Certified **AI Foundations Associate**, Oracle (Oct 2025)
+- **AWS Cloud Practitioner Essentials**, Amazon Web Services (Apr 2025)
+- **Graph-E-thon 3.0**: Top 15 of 900+ teams
+
+## Education
+
+**B.Tech, Computer Science & Engineering**, Graphic Era (Deemed to be University), Dehradun (2023–2027)

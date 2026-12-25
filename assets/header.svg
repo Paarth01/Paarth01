@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
+  <title id="t">Paarth Agarwal</title>
+  <desc id="d">Software engineer focused on backend systems, developer tools and applied machine learning. B.Tech Computer Science, Graphic Era University, class of 2027.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1a"/>
+      <stop offset="1" stop-color="#0c1a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#22d3ee"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="fadeMask"><rect x="640" y="0" width="560" height="280" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="280" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect x="640" y="0" width="560" height="280" fill="url(#dots)" opacity="0.14" mask="url(#fadeMask)"/>
+
+    <!-- request path motif: client -> gateway -> services -> store -->
+    <g stroke="#22d3ee" stroke-width="1.5" fill="none" opacity="0.55">
+      <path d="M905 140 H965"/>
+      <path d="M1005 140 C1030 140 1030 92 1055 92"/>
+      <path d="M1005 140 H1055"/>
+      <path d="M1005 140 C1030 140 1030 188 1055 188"/>
+      <path d="M1095 92 C1115 92 1115 140 1130 140"/>
+      <path d="M1095 140 H1130"/>
+      <path d="M1095 188 C1115 188 1115 140 1130 140"/>
+    </g>
+    <g fill="#0a0f1a" stroke="#22d3ee" stroke-width="1.5">
+      <circle cx="890" cy="140" r="15" opacity="0.8"/>
+      <rect x="965" y="122" width="40" height="36" rx="8"/>
+      <circle cx="1075" cy="92" r="20" opacity="0.7"/>
+      <circle cx="1075" cy="140" r="20" opacity="0.7"/>
+      <circle cx="1075" cy="188" r="20" opacity="0.7"/>
+      <rect x="1130" y="122" width="34" height="36" rx="6" opacity="0.8"/>
+    </g>
+
+    <rect x="64" y="72" width="4" height="136" rx="2" fill="url(#accent)"/>
+
+    <text x="92" y="98" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#22d3ee" letter-spacing="1">github.com/Paarth01</text>
+    <text x="90" y="150" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" fill="#e6edf3">Paarth Agarwal</text>
+    <text x="92" y="186" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#a9bacb">Software Engineer · Backend Systems · Developer Tools · Applied ML</text>
+    <text x="92" y="212" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#6b7f95">B.Tech CSE '27 · Graphic Era University · Dehradun, India</text>
+  </g>
+</svg>
